@@ -1,0 +1,17 @@
+/* Preserve the two original materials and the shelf in the first view of a
+   short workroom. Only this panel is affected, including phone landscape. */
+@media (max-height:630px) {
+  #pup-home #sheet[data-mode=studio] .stitch-entry{padding:0 0 2px;margin:0 0 3px}
+  #pup-home #sheet[data-mode=studio] [data-do=beginTrail]{min-height:48px;padding:3px 8px}
+  #sheet[data-mode=studio] .stitch-entry .mini-quilt{width:41px;height:37px}
+  #pup-home #sheet[data-mode=studio] .stitch-entry>div{margin:2px 0 0}
+  #pup-home #sheet[data-mode=studio] .stitch-entry>div button{min-height:35px;font-size:12px;padding:3px 5px}
+  #sheet[data-mode=studio] p.hint:has(+.work-choices){display:none}
+  #pup-home #sheet[data-mode=studio] .work-choices{margin:4px 0;gap:6px}
+  #pup-home #sheet[data-mode=studio] .work-choices button{min-height:53px;padding:4px 5px}
+  #pup-home #sheet[data-mode=studio] .work-choices .house-art{width:39px;height:35px}
+  #pup-home #sheet[data-mode=studio] .work-count{margin:4px 0 0;padding:4px 0 0}
+  #pup-home #sheet[data-mode=studio] .work-count button{min-height:36px;padding:4px 8px}
+  #pup-home #sheet[data-mode=studio] .work-count+.setting-row{margin:5px 0}
+  #pup-home #sheet[data-mode=studio] .work-count+.setting-row button{min-height:38px;padding:4px 5px;font-size:13px}
+}

@@ -1,0 +1,8 @@
+* -text
+*.blend binary
+*.glb binary
+*.wav binary
+*.webp binary
+*.jpg binary
+*.png binary
+*.dll binary

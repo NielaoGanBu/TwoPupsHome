@@ -1,0 +1,82 @@
+{
+  "petal.pin": {
+    "bytes": 16826,
+    "sha256": "20e136df660fd07f21d7d551d48f0cf3fb807ca29e68b238a281b8209bf91218"
+  },
+  "petal.daisy": {
+    "bytes": 17774,
+    "sha256": "d550d9722de873534395df87414ce81db1f6aac0d2a4caf552e01c3893e5a576"
+  },
+  "petal.bow": {
+    "bytes": 16452,
+    "sha256": "11e1e95a4dbef76e19d1ce9cfcf25fcf84048ac06f3374c0917f08a10d0a4aa0"
+  },
+  "petal.sailor": {
+    "bytes": 23908,
+    "sha256": "fdfac844a22b8767c61412296a8aa11fafac8b6db6dc7513ffb086f7441ec273"
+  },
+  "petal.tulips": {
+    "bytes": 14772,
+    "sha256": "125919d92de7a40104fd54f64b9d0801e9b7adef16223fcd7ee81eca2cdeed76"
+  },
+  "cider.bib": {
+    "bytes": 22808,
+    "sha256": "fb0dca6be134527ecffc40fc866dbcf0372d9fd0107f05cab070b9e1194969bc"
+  },
+  "cider.toffee": {
+    "bytes": 23522,
+    "sha256": "2dd09442a87892c0ce58409139b866ee0211164a1dbe06c0c4a617f1cefd637a"
+  },
+  "cider.phone": {
+    "bytes": 18272,
+    "sha256": "8802dcd950d4b2dc7bc5ca8e0fd8586d794a0a707fc876ea01d8c4a7497f8366"
+  },
+  "cider.wind": {
+    "bytes": 11848,
+    "sha256": "b427369eff1f98032197ba26d1922f23b75ab940c34982c527c77cc07f8960b0"
+  },
+  "cider.chef": {
+    "bytes": 18182,
+    "sha256": "60817b11ef941e221519c013e2baad05c6f06e9b3255128737d3e6a1282377b9"
+  },
+  "glaze.lawn": {
+    "bytes": 31206,
+    "sha256": "190dd14f5c6ed0d84adf29baa9302dd405fd838efbfffc5a7648ad966d636450"
+  },
+  "glaze.apron": {
+    "bytes": 22666,
+    "sha256": "209e8ebae0f6063d02e23f489e724fc4937d4876f42095fe79c4e0fea4adee29"
+  },
+  "glaze.ink": {
+    "bytes": 22110,
+    "sha256": "efaa5021086a975581a67d9d5f76597e5b2d61bffd6a2d3fc5d1f23ec0be01c2"
+  },
+  "glaze.beret": {
+    "bytes": 17954,
+    "sha256": "6d2645c0417ba569058e726df55db057d4bac3bfd760299b4f3f844566ba8846"
+  },
+  "glaze.bath": {
+    "bytes": 19424,
+    "sha256": "84bafc4a4100f7f77fafc07fe68a14c0cd70da48785724ca4517d17ddffc635a"
+  },
+  "moon.arcade": {
+    "bytes": 41552,
+    "sha256": "dac40fb42f934a72177bb403bb36dbc776250f59b1067cfd71df6b7ef41c10a1"
+  },
+  "moon.loft": {
+    "bytes": 35050,
+    "sha256": "8528bf8bd20265c4cd704ff4658e5e4b641e794fd66e4e567d42daf9cdcbefb0"
+  },
+  "moon.robe": {
+    "bytes": 21744,
+    "sha256": "397be1789b82ef2f90f54c5e76b6e86f917abbb68a878b1b47448efd01afd9a8"
+  },
+  "moon.dusk": {
+    "bytes": 21944,
+    "sha256": "d485664b7a60dde356a81493f27622282cdf8794c63df882f59d4ec199c6028c"
+  },
+  "moon.globe": {
+    "bytes": 17872,
+    "sha256": "7a26f167b28cc24c52dd6de47fd8d175dcd9b9870c85c9deea99e206c9ac0f06"
+  }
+}

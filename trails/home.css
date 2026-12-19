@@ -1,0 +1,223 @@
+/* Match the hand-painted shelf and controls. This small invitation can be
+   dismissed permanently. The studio keeps its ordinary workbench controls. */
+#pup-home #trail-note {
+  position:absolute;bottom:var(--bottom);right:var(--right);display:flex;gap:2px;
+  padding:4px;align-items:center;max-width:292px;isolation:isolate;
+}
+#trail-note .mini-quilt{width:46px;height:40px;margin:-2px 1px -2px -3px}
+#pup-home #trail-note button{padding:0 10px;min-height:43px;font-size:14px}
+#pup-home #trail-note [data-do=nextTrail]{color:var(--leaf)}
+#pup-home #trail-note [data-do=quietTrail]{padding:0;width:38px;color:#845d49}
+#trail-note [data-do=quietTrail] svg{width:17px;height:17px}
+#pup-home #controls:is(.busy,.reading) #trail-note,#pup-home.on-map #trail-note,
+#pup-home.in-hand #trail-note,#pup-home:has(dialog[open]) #trail-note{display:none}
+#pup-home .stitch-entry{padding:6px 0 11px;margin-bottom:11px;border-bottom:1px dashed var(--stitch)}
+#pup-home [data-do=beginTrail]{display:flex;align-items:center;justify-content:flex-start;text-align:left;color:var(--leaf);
+  background:#e6f0de;gap:10px;width:100%;min-height:69px;padding:8px 11px}
+.stitch-entry .mini-quilt{width:57px;height:48px}
+.stitch-entry button>span{display:grid;gap:4px}
+.stitch-entry button>b,.stitch-entry button span b{font-size:15px}
+.stitch-entry small{font-size:12px;color:#53644e;font-weight:520;white-space:normal}
+.stitch-entry button svg:last-child{margin-left:auto;width:18px}
+.stitch-entry>div{display:flex;align-items:center;gap:4px;margin-top:4px}
+#pup-home .stitch-entry>div button{font-size:13px;min-height:37px;padding:5px 8px}
+#pup-home .stitch-entry [data-do=toggleTrails]{margin-left:auto;font-size:12px;color:var(--pale)}
+#pup-home .trail-leaf{display:grid;gap:12px}
+.leaf-nav,.leaf-actions{display:flex;gap:5px;align-items:center;flex-wrap:wrap}
+.leaf-actions{display:grid;grid-template-columns:repeat(2,1fr)}
+.leaf-nav b{flex:1;text-align:center;font-size:13px}
+#pup-home .trail-leaf button {min-width:39px;min-height:42px;font-size:13px;padding:6px;background:var(--hover)}
+#pup-home .trail-leaf .leaf-actions button[data-spot]{background:var(--mint);color:var(--leaf)}
+#pup-home .trail-leaf .leaf-actions button.thread-main{grid-column:1/-1;color:white;background:var(--leaf);justify-content:center}
+#pup-home .trail-leaf h3{font-size:17px}
+#trail-print {width:100%;aspect-ratio:16/9;display:block}
+#pup-home #study-work [data-do=stampTrail]{background:var(--mint);color:var(--leaf)}
+#pup-home.threading #controls,#pup-home.threading #room-tags,#pup-home.threading #unhide,
+#pup-home.threading #object-name,#pup-home.threading #drop-guide{display:none}
+#pup-home.threading #notice,#pup-home.threading #snap-msg{top:calc(var(--top) + 73px)}
+#pup-home #trail-play{position:absolute;inset:0;pointer-events:auto;overflow:hidden;touch-action:none}
+#trail-play>.paper{display:flex;gap:6px;align-items:center;position:absolute;padding:5px;top:var(--top)}
+#trail-play .thread-return{left:var(--left)}
+#trail-play .thread-corner{right:var(--right)}
+#pup-home #trail-play button{min-height:43px;min-width:42px;padding:6px 11px}
+#trail-play button>svg:not(.house-art){width:18px;height:18px}
+#pup-home #trail-play .thread-hint{
+  left:50%;transform:translateX(-50%);text-align:center;
+  display:grid;gap:3px;max-width:calc(100% - 395px);padding:10px 24px;pointer-events:none;
+}
+#trail-play .thread-hint b{font-size:17px}
+#trail-play .thread-hint small{font-size:13px;font-weight:500;color:var(--pale)}
+#trail-bed{position:absolute;pointer-events:auto;touch-action:none;cursor:crosshair}
+#trail-play[data-phase=garden] #trail-bed{cursor:pointer}
+#trail-play[data-phase=boat] #trail-bed{cursor:grab}
+#trail-play[data-phase=boat] #trail-bed:active{cursor:grabbing}
+#pup-home #trail-play .thread-tray{
+  left:50%;top:auto;width:max-content;max-width:calc(100vw - var(--left) - var(--right));bottom:var(--bottom);
+  transform:translateX(-50%);gap:9px;padding:8px;
+}
+.thread-pencils,.thread-colors,.thread-actions,.thread-duo{display:flex;align-items:center;gap:3px}
+.thread-pencils{flex-direction:column;gap:0;padding-inline:4px}
+#pup-home #trail-play .thread-pencils button{min-height:37px;font-size:13px;padding:5px 9px}
+#pup-home #trail-play .thread-colors button{padding:3px;width:44px;min-height:42px}
+#trail-play .thread-colors i{background:var(--thread);width:29px;height:29px;border-radius:50%;display:grid;place-items:center;
+  border:1px solid #5d37183b;box-shadow:inset 0 -3px #412b261c,inset 0 3px #ffffff2b}
+#trail-play .thread-colors svg{opacity:0;width:19px;height:19px;color:white;stroke-width:3}
+#trail-play .thread-colors button[aria-pressed=true] i{outline:2px solid var(--thread);outline-offset:2px}
+#trail-play .thread-colors button[aria-pressed=true] svg{opacity:1}
+#trail-play .thread-duo{gap:8px}
+#pup-home #trail-play .thread-duo button{padding:9px 15px;min-height:79px;gap:8px;border-radius:15px}
+#trail-play .partner span{display:flex;flex-direction:column;gap:3px;align-items:start;font-size:13px;font-weight:540}
+#trail-play .partner small{font-size:16px;font-weight:720}
+#trail-play .partner .house-art{width:55px;height:50px}
+#trail-play .trailGrow{background:var(--mint);color:var(--leaf)}
+#trail-play .trailSail{background:#ffe2c5;color:#8c3c22}
+#pup-home #trail-play .thread-main {background:var(--leaf);color:white;padding:8px 19px;min-height:49px;font-size:15px}
+#pup-home #trail-play .thread-caution {background:var(--accent);color:white}
+#trail-play [data-do=readTrail]{background:var(--mint);color:var(--leaf)}
+#trail-play [data-do=sendWind]{touch-action:none;min-width:155px}
+#trail-play .breeze-meter{width:185px;height:9px;border-radius:8px;position:relative;margin:0 13px;background:#ebd7b7}
+.breeze-meter i{position:absolute;inset:0;border-radius:inherit;background:#4d938e;transform-origin:left}
+.breeze-meter b{position:absolute;top:50%;transform:translate(-50%,-50%);border-radius:50%;color:#a25725;
+  padding:2px;background:#fff4da;border:1px solid #bd6c32}
+#trail-play .breeze-meter b svg{width:17px;height:17px}
+.breeze-meter b.lit{color:#8b401e;background:#ffca55}
+.breeze-meter b.lit svg,.breeze-meter b.touching svg{fill:#f7ac38}
+.breeze-meter b.touching{outline:3px solid #e59935;outline-offset:2px}
+@media(hover:hover) and (pointer:fine){
+ #pup-home #trail-play .thread-main:hover,#pup-home .leaf-actions button.thread-main:hover{background:#154f43}
+ #pup-home #trail-play .trailGrow:hover,#pup-home [data-do=beginTrail]:hover{background:#c6e6cf}
+ #pup-home #trail-play .trailSail:hover{background:#ffd29f}
+}
+@media(max-width:1080px) and (min-width:701px){
+ #pup-home #trail-note{bottom:calc(var(--bottom) + var(--shelf) + 10px)}
+ #pup-home #trail-note button{font-size:13px}
+ #trail-note .mini-quilt{width:39px}
+}
+@media(max-width:812px){
+ #trail-play>.paper{gap:2px}
+ #pup-home #trail-play button{font-size:13px;padding:4px 8px}
+ #pup-home #trail-play .thread-hint{max-width:calc(100% - 308px);padding:8px 10px}
+ #trail-play .thread-hint b{font-size:15px}
+ #trail-play .thread-hint small{font-size:12px}
+ #pup-home #trail-play .thread-duo button{padding:8px 10px;gap:4px}
+ #trail-play .partner .house-art{width:42px;height:40px}
+ #trail-play .partner small{font-size:14px}
+}
+@media(max-width:745px){
+ #pup-home #trail-note{bottom:auto;top:calc(var(--top) + 178px);left:50%;right:auto;transform:translateX(-50%);width:max-content}
+ #pup-home #trail-note button{font-size:13px;min-height:37px}
+ #trail-note .mini-quilt{width:36px;height:34px}
+ #pup-home #trail-play .thread-hint{top:calc(var(--top) + 61px);max-width:calc(100% - var(--left) - var(--right));width:max-content}
+}
+@media(max-width:650px) and (min-height:481px){
+ #pup-home #trail-play .thread-tray[data-phase=draw]{flex-direction:column;gap:4px}
+ #pup-home #trail-play .thread-tray[data-phase=garden]{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ #trail-play .thread-tray[data-phase=garden] .thread-colors{grid-row:1;grid-column:1/-1;justify-content:center}
+ #pup-home #trail-play .thread-tray[data-phase=boat]{display:grid;grid-template-columns:1fr 1.45fr;justify-items:center}
+ #trail-play .breeze-meter{grid-column:1/-1;margin:9px 13px 11px}
+ #trail-play .thread-duo{width:100%}
+ #pup-home #trail-play .thread-duo button{flex:1;min-height:55px}
+ #pup-home #trail-play .thread-pencils button{min-height:36px}
+ #pup-home #trail-play .thread-tray[data-phase=finish] button{font-size:13px;padding:6px 9px;gap:3px}
+ #pup-home #trail-play .thread-tray[data-phase=finish] button svg{display:none}
+ #pup-home #trail-play .thread-tray[data-phase=replace]{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ #pup-home #trail-play .thread-tray[data-phase=replace] button{padding:4px 11px}
+ #pup-home.threading #notice,#pup-home.threading #snap-msg{top:calc(var(--top) + 125px)}
+}
+@media(max-width:400px){
+ #pup-home #study-work .work-slip>div{gap:1px;flex-wrap:wrap;justify-content:center}
+ #pup-home #study-work .work-slip>div button{padding:0 5px;min-height:37px}
+ #pup-home #trail-play .thread-tray{gap:3px;padding:5px}
+ #pup-home #trail-play .thread-tray[data-phase=finish] button{padding:6px 8px}
+ #pup-home #trail-play .thread-actions button{font-size:12px;padding:4px 6px}
+}
+@media(max-height:630px){
+ #pup-home #trail-note{display:none}
+}
+@media(max-height:480px){
+ #pup-home #trail-play .thread-hint{top:var(--top);width:max-content;max-width:calc(100% - 242px);padding:8px 11px}
+ #trail-play .thread-hint b{font-size:13px}
+ #trail-play .thread-hint small{display:none}
+ #pup-home #trail-play>.paper{padding:3px}
+ #pup-home #trail-play button,#pup-home #trail-play .thread-main{padding:4px 7px;min-height:38px;font-size:12px;min-width:36px}
+ #pup-home #trail-play .thread-tray{padding:4px;gap:4px}
+ #trail-play .thread-tray .thread-actions button svg,#trail-play .thread-corner button svg{display:none}
+ #pup-home #trail-play .thread-duo button{min-height:39px;padding:3px 7px}
+ #trail-play .partner .house-art{width:31px;height:28px}
+ #trail-play .partner span{font-size:0;gap:0}
+ #trail-play .partner small{font-size:12px}
+ #trail-play .thread-pencils{flex-direction:row;gap:2px;padding:0}
+ #pup-home #trail-play .thread-pencils button{font-size:12px;padding:4px}
+ #pup-home #trail-play .thread-colors button{width:36px;min-height:36px}
+ #trail-play .thread-colors i{width:21px;height:21px}
+ #trail-play .thread-duo,#trail-play .thread-actions,#trail-play .thread-colors{gap:1px}
+ #trail-play [data-do=sendWind]{min-width:86px}
+ #trail-play .breeze-meter{width:129px}
+}
+@media(max-height:480px) and (max-width:550px){
+ #pup-home #trail-play .partner .house-art{display:none}
+ #pup-home #trail-play .thread-tray[data-phase=draw]{display:grid;grid-template-columns:1fr auto;gap:3px}
+ #pup-home #trail-play .thread-pencils{flex-direction:column}
+ #pup-home #trail-play .thread-duo{flex-direction:column}
+ #pup-home #trail-play .thread-duo button{padding:2px 6px}
+ #pup-home #trail-play .thread-hint{max-width:calc(100% - 205px);padding:5px}
+ #pup-home #trail-play .thread-tray[data-phase=garden]{flex-wrap:wrap;justify-content:center}
+ #pup-home #trail-play .thread-corner button{padding:4px}
+}
+
+#trail-play[data-phase=music] #trail-bed{cursor:pointer}
+.thread-tray[data-phase=music] {display:flex;align-items:center;justify-content:center}
+.tap-song,.song-actions{display:flex;gap:4px;align-items:center;justify-content:center}
+.tap-song{min-height:32px;margin-inline:6px}
+.tap-song i{display:grid;place-items:center;flex:none;width:24px;height:24px;background:#e6d7bf;color:#fffef5;font:700 16px "Trebuchet MS",sans-serif;
+ border-radius:50%;text-shadow:0 1px 2px #2118136b}
+.tap-song i:empty{height:10px;width:10px;margin:7px 5px}
+#pup-home .stitch-listen{font-weight:650;color:var(--leaf)}
+@media(max-width:704px){
+ #pup-home #trail-play .thread-tray[data-phase=music]{flex-direction:column;padding:5px}
+ #pup-home #trail-play .song-actions button{padding:6px 10px;min-width:38px;font-size:13px;min-height:42px}
+ .tap-song i{width:22px;height:22px;font-size:14px}
+ .tap-song i:empty{margin:5px}
+ #pup-home .stitch-entry>div button{padding:4px}
+}
+@media(max-width:407px){
+ #pup-home #trail-play .song-actions button svg,#pup-home .stitch-entry>div button svg{display:none}
+ .tap-song i{width:20px;height:20px}
+}
+@media(max-height:480px){
+ #pup-home #trail-play .thread-tray[data-phase=music]{flex-direction:row;gap:3px}
+ #pup-home #trail-play .song-actions button{padding:5px 7px;font-size:12px;min-height:37px}
+ .tap-song i{margin:0 !important;width:19px;height:19px;font-size:13px}
+ .tap-song i:empty{margin:0 3px !important}
+ #pup-home .song-actions button svg{display:none}
+}
+@media(max-height:480px) and (max-width:456px){
+ #pup-home #trail-play .tap-song{display:none}
+}
+
+#pup-home .draft-options{justify-content:flex-end}
+#pup-home .draft-options small{color:var(--pale);font-size:12px;margin-right:auto}
+#pup-home .draft-options [data-do=wipeTrace]{background:var(--accent);color:white}
+#pup-home .draft-options [data-do=discardTrace]{color:var(--accent)}
+.replace-picture{width:98px;height:auto;margin-left:3px}
+@media(max-width:650px) and (min-height:481px){
+ .replace-picture{grid-column:1/-1;justify-self:center}
+}
+@media(max-height:480px){.replace-picture{width:65px}}
+#pup-home .step-line{display:flex;justify-content:space-between;align-items:center;padding:10px 7px 10px 11px;
+ border-radius:14px;background:#e4f0df;color:var(--leaf);gap:6px;margin:0 0 8px}
+.step-line p{display:grid;gap:4px}
+.step-line small{font-size:12px;line-height:1.68;white-space:normal}
+#pup-home .step-line button{flex:none;min-height:40px;padding:5px 10px;background:var(--page);font-size:13px}
+@media(max-height:480px){#pup-home .step-line{padding:6px}#pup-home .step-line button{padding:4px 7px}}
+#pup-home #study-work [data-do=onStand]{background:var(--mint);color:var(--leaf)}
+#pup-home .reply-note button{margin-bottom:6px}
+@media(max-width:555px){
+ #pup-home #study-work>.work-place{padding:4px 5px;gap:0}
+ #pup-home #study-work>.work-place button{font-size:12px;padding-inline:7px;min-height:38px}
+ #pup-home #study-work>.work-place button svg{display:none}
+}
+@media(max-height:560px){
+ #pup-home #study-work .work-slip>div button{padding:0 7px}
+ #pup-home #study-work .work-slip>div button svg{display:none}
+}

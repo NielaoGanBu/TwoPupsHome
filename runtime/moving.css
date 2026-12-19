@@ -1,0 +1,29 @@
+#move-house[open]{display:flex;flex-direction:column;gap:10px;width:min(490px,calc(100vw - var(--left) - var(--right)));overflow:hidden}
+#move-house .move-pages{flex:1;min-height:95px;overflow:auto;padding:0 3px}
+#move-house section+section{padding-top:14px;margin-top:13px;border-top:1px solid var(--line)}
+#move-house h3{font-size:16px}
+#move-house p,#move-house label{line-height:1.72;font-size:13px;color:var(--pale);margin:7px 0}
+#move-house #move-now{font-weight:600;color:var(--ink);font-size:14px}
+#move-house label,.move-heading,.move-foot>div{display:flex;align-items:center;gap:8px}
+.move-heading{justify-content:space-between}
+#move-house label{cursor:pointer;min-height:39px;color:var(--ink);font-weight:600}
+#move-house input{accent-color:var(--leaf);width:19px;height:19px;margin:0}
+#move-house :is(.move-pages,.move-foot) button{background:var(--hover);min-height:43px;padding:7px 15px}
+#move-house button svg{width:17px;height:17px}
+#move-house :is(.move-pages,.move-foot) button.primary{background:var(--leaf);color:white}
+#move-house #move-save{width:100%}
+#move-house #move-now-save{background:var(--mint);color:var(--leaf)}
+#move-house #move-list{display:grid;gap:6px;padding:10px 0 0}
+#move-house .move-slot{justify-content:space-between;text-align:left;white-space:normal;overflow-wrap:anywhere}
+#move-house .move-slot[aria-current=true]{background:var(--mint);color:var(--leaf);cursor:default}
+#move-house output:not(:empty){display:block;font-size:13px;line-height:1.65;padding:10px 12px;background:#fff1c9;color:#66371c;border-radius:12px}
+.move-foot>div{justify-content:flex-end;margin-top:9px}
+.move-foot:has(output:empty),.move-foot>div:not(:has(button:not([hidden]))){display:none}
+@media(hover:hover) and (pointer:fine){#move-house .move-pages button:hover{box-shadow:inset 0 0 0 1.5px var(--leaf)}}
+@media(max-height:500px){
+  #move-house[open]{gap:4px;padding:6px 12px}
+  #move-house .paper-title h2{font-size:17px}
+  #move-house .move-foot>div{margin-top:3px}
+  #move-house output:not(:empty){padding:4px 8px}
+}
+

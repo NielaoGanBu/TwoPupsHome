@@ -1,0 +1,383 @@
+{
+  "format": "PCM16 / 24000 Hz / mono",
+  "clips": {
+    "pad0": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/footstep_carpet_000.ogg",
+      "source": "footstep_carpet_000.ogg",
+      "sourceSha256": "b9524658b52a99a20590f8feefc103088637fd13ea8ec35811aee785e1f2f330",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3700,
+      "seconds": 0.1272,
+      "wavSha256": "5f1cae6fd5329ee323ac3aed76dc43d7644a79a0cfff3a9f57d7e49727de9da4"
+    },
+    "pad1": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/footstep_carpet_002.ogg",
+      "source": "footstep_carpet_002.ogg",
+      "sourceSha256": "9af3c3f76705107339e72036e4053bdca3eaa50ad31c8c929f42ce8d40e5d781",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3700,
+      "seconds": 0.1278,
+      "wavSha256": "551e91878fbca9dcbe79ebf4fceaea84f27e18c78ad4b6a7b0bc8fee47910cc3"
+    },
+    "pad2": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/footstep_carpet_004.ogg",
+      "source": "footstep_carpet_004.ogg",
+      "sourceSha256": "4ae7454338d57c7d102145919ae653c7d010eb542797c4f25a1c7470be3a7e4c",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3700,
+      "seconds": 0.1242,
+      "wavSha256": "4ca3e1b1d075809c9fedafd807dd136a04e90bc86578676731cd99f8828a00f6"
+    },
+    "wood0": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/footstep_wood_000.ogg",
+      "source": "footstep_wood_000.ogg",
+      "sourceSha256": "5f1c252942a220d658121bd9417448cd19649ded9fff2ff15f6e50899373ce8e",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3300,
+      "seconds": 0.1103,
+      "wavSha256": "b66d136ccc02000c5107965ded541ef442ba78ac04437fc787afa0af9266f7c7"
+    },
+    "wood1": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/footstep_wood_002.ogg",
+      "source": "footstep_wood_002.ogg",
+      "sourceSha256": "9ff095b05cee5eec40b081defe3f0eef7232bb16d4865ce03b9f6dbab875cfdd",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3300,
+      "seconds": 0.1072,
+      "wavSha256": "d3c1806619114d082f4b5ed847c6fa13618453c02bf1d51e357ff42137fe50a0"
+    },
+    "wood2": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/footstep_wood_003.ogg",
+      "source": "footstep_wood_003.ogg",
+      "sourceSha256": "2a68a083daa9eda08fed0ea5da5280dfbe0de226196c576be02f95259dd139d9",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3300,
+      "seconds": 0.1045,
+      "wavSha256": "fbfc2bd20238e48936426dcf3dc56c3c05f5b67710833e571b3a165a4a2a3435"
+    },
+    "latch0": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/impactWood_light_000.ogg",
+      "source": "impactWood_light_000.ogg",
+      "sourceSha256": "eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 4290,
+      "seconds": 0.1417,
+      "wavSha256": "a22212d5ba8e53f205cdcd6185624488e5f93abefcf2e17e9e8c6a86a2c574f4"
+    },
+    "latch1": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/impactWood_light_003.ogg",
+      "source": "impactWood_light_003.ogg",
+      "sourceSha256": "cdfbe8af2fe7ff9ee28f337a0a989deee0f327620da456c8413644880e9d0004",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 4290,
+      "seconds": 0.1315,
+      "wavSha256": "14828dc5f595390f3915d39f12fc749a31295a3cea5a5a23037de3c5d7feebab"
+    },
+    "plush0": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/impactSoft_medium_001.ogg",
+      "source": "impactSoft_medium_001.ogg",
+      "sourceSha256": "7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3250,
+      "seconds": 0.1833,
+      "wavSha256": "5a9fad889f28a2bf5b70811737ad41ce20324207fcb4dfbe8cd185a562643176"
+    },
+    "plush1": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/impactSoft_medium_003.ogg",
+      "source": "impactSoft_medium_003.ogg",
+      "sourceSha256": "5c4a1f35fde7e14046931da7bc3d1b23736541b7190ba107e08a379c4ca43cd6",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3250,
+      "seconds": 0.1403,
+      "wavSha256": "01c933ec0ceeaf040a98316e36cd7cbbb9e293768f0a788e550608a4c455cc7d"
+    },
+    "glass": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/impactGlass_light_002.ogg",
+      "source": "impactGlass_light_002.ogg",
+      "sourceSha256": "710db7451bb7857b9140dfe6afe4621ea2188ad65eda3919c569d1bb285b933d",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 5740,
+      "seconds": 0.1726,
+      "wavSha256": "3223279d02585322b26d1313501f920299d2e739888e0da2d0ef46b75a6f0067"
+    },
+    "plate": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/impactPlate_light_001.ogg",
+      "source": "impactPlate_light_001.ogg",
+      "sourceSha256": "947915c2eb6ac57ee08fd3a48b297fd108d69abc72076e79882c21cad0eef56e",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 5290,
+      "seconds": 0.3174,
+      "wavSha256": "6fb0f5fcb35ad58d3ac50b13065c404ace3687989311ed4d168545b3cbfc57f2"
+    },
+    "switch": {
+      "title": "Impact Sounds 1.0",
+      "author": "Kenney",
+      "page": "https://kenney.nl/assets/impact-sounds",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://raw.githubusercontent.com/GeorgeQLe/assets-sfx-combat/9662dc1bed3b06ae753045915f9accfac044c7ce/assets/kenney/impact-sounds/Audio/impactGeneric_light_002.ogg",
+      "source": "impactGeneric_light_002.ogg",
+      "sourceSha256": "d0bf60905b59ff630ffe01eb0edeeacd2504eaa8fb6523aeef7d2458b78264d3",
+      "rangeSeconds": [
+        0,
+        null
+      ],
+      "lowpassHz": 3390,
+      "seconds": 0.1311,
+      "wavSha256": "809d96b8960843673712767dd31f52fad6791ff6060fb9713ba90bdba612bdeb"
+    },
+    "leaf": {
+      "title": "Page turned",
+      "author": "Beussa",
+      "page": "https://freesound.org/people/Beussa/sounds/749880/",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://cdn.freesound.org/previews/749/749880_6525386-hq.mp3",
+      "source": "749880.mp3",
+      "sourceSha256": "4b38b5c58abb206d5b86b9d5b6a3acde8eea90c288ef194b4a67503fe659b4a9",
+      "rangeSeconds": [
+        0,
+        0.678
+      ],
+      "lowpassHz": 6300,
+      "seconds": 0.6727,
+      "wavSha256": "447a6740bf804a1663d5d6d662322d07d721408e3aae9923c89eb075188dc8de"
+    },
+    "fork0": {
+      "title": "fork stabbing food eating clinking plate.wav",
+      "author": "buzzatsea",
+      "page": "https://freesound.org/people/buzzatsea/sounds/463902/",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://cdn.freesound.org/previews/463/463902_3298379-hq.mp3",
+      "source": "463902.mp3",
+      "sourceSha256": "eba10ff2cd3f24925186ebf586d57358c61fcbb2575d04d63cbe0c5c80b8661c",
+      "rangeSeconds": [
+        1.086,
+        1.464
+      ],
+      "lowpassHz": 5400,
+      "seconds": 0.2433,
+      "wavSha256": "a29b07551e213fbf9c7c129612dc5b42045692e1fda1bc31210624001213a413"
+    },
+    "fork1": {
+      "title": "fork stabbing food eating clinking plate.wav",
+      "author": "buzzatsea",
+      "page": "https://freesound.org/people/buzzatsea/sounds/463902/",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://cdn.freesound.org/previews/463/463902_3298379-hq.mp3",
+      "source": "463902.mp3",
+      "sourceSha256": "eba10ff2cd3f24925186ebf586d57358c61fcbb2575d04d63cbe0c5c80b8661c",
+      "rangeSeconds": [
+        3.006,
+        3.392
+      ],
+      "lowpassHz": 5900,
+      "seconds": 0.1405,
+      "wavSha256": "9581495ec9e1385fdf62306d08655e5148f2c41b81d24ec0b4590c42e95ab89a"
+    },
+    "bounce0": {
+      "title": "Bouncing ball on a wooden floor.wav",
+      "author": "Hashdemboii",
+      "page": "https://freesound.org/people/Hashdemboii/sounds/493233/",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://cdn.freesound.org/previews/493/493233_9616132-hq.mp3",
+      "source": "493233.mp3",
+      "sourceSha256": "010d365ea1446de02115f676a85b70cc7190724c98f0c83a434cd98e27ae7057",
+      "rangeSeconds": [
+        7.309,
+        7.669
+      ],
+      "lowpassHz": 2700,
+      "seconds": 0.1494,
+      "wavSha256": "f457feaece10944614cbf7546e0537dffcd548c3d67df6cd0f3d63e5cdb478f2"
+    },
+    "bounce1": {
+      "title": "Bouncing ball on a wooden floor.wav",
+      "author": "Hashdemboii",
+      "page": "https://freesound.org/people/Hashdemboii/sounds/493233/",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://cdn.freesound.org/previews/493/493233_9616132-hq.mp3",
+      "source": "493233.mp3",
+      "sourceSha256": "010d365ea1446de02115f676a85b70cc7190724c98f0c83a434cd98e27ae7057",
+      "rangeSeconds": [
+        4.501,
+        4.726
+      ],
+      "lowpassHz": 3000,
+      "seconds": 0.1496,
+      "wavSha256": "6cae6822f0645068b15a9b6e7eec855785e6deeeb00f7c1e24421de4c26dc143"
+    },
+    "draw": {
+      "title": "Drawer Opening And Closing",
+      "author": "shaunhillyard",
+      "page": "https://freesound.org/people/shaunhillyard/sounds/830502/",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://cdn.freesound.org/previews/830/830502_4759831-hq.mp3",
+      "source": "830502.mp3",
+      "sourceSha256": "2ba14df7559a7e99b6b5f939ce3cdc172229917f3cd977ac01bd4c34c29a0374",
+      "rangeSeconds": [
+        1.391,
+        1.961
+      ],
+      "lowpassHz": 3900,
+      "seconds": 0.57,
+      "wavSha256": "b9b1326f86b86062e419b0fb104bb4e447a79626c434ee4bca1c3e850a9f25a3"
+    },
+    "shut": {
+      "title": "Drawer Opening And Closing",
+      "author": "shaunhillyard",
+      "page": "https://freesound.org/people/shaunhillyard/sounds/830502/",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://cdn.freesound.org/previews/830/830502_4759831-hq.mp3",
+      "source": "830502.mp3",
+      "sourceSha256": "2ba14df7559a7e99b6b5f939ce3cdc172229917f3cd977ac01bd4c34c29a0374",
+      "rangeSeconds": [
+        4.434,
+        5.105
+      ],
+      "lowpassHz": 4300,
+      "seconds": 0.6568,
+      "wavSha256": "ce17e9e511e86017604400f13c6ad7076ec193739d20bd4cc0f2586cc1641a37"
+    },
+    "pour": {
+      "title": "Water Pouring Quickly Into Glass",
+      "author": "jbeetle",
+      "page": "https://freesound.org/people/jbeetle/sounds/274777/",
+      "license": "CC0-1.0",
+      "licensePage": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "download": "https://cdn.freesound.org/previews/274/274777_3029356-hq.mp3",
+      "source": "274777.mp3",
+      "sourceSha256": "22758cc2c4dab9b28c7f694991244c0e0fb79a51cfb259ce205c839740300241",
+      "rangeSeconds": [
+        0.381,
+        1.861
+      ],
+      "lowpassHz": 6400,
+      "seconds": 1.4712,
+      "wavSha256": "81b38b1f24cc381307b73de169a776eca533d814853563166325876bf7105059"
+    }
+  }
+}

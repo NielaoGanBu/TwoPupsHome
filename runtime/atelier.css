@@ -1,0 +1,123 @@
+/* Music and workroom. */
+#pup-home .record-list {display:grid;gap:5px;margin-top:12px}
+#pup-home .record-list button{gap:12px;justify-content:flex-start}
+#pup-home .record-list i{display:grid;place-items:center;color:white;border-radius:9px}
+.record-now {display:flex;align-items:center;gap:15px;padding:14px;margin:10px 0 0;background:#f3e6cf;border-radius:18px}
+.record-now strong {display:block;font-size:18px;margin:1px 0}
+.record-now i {background:repeating-radial-gradient(circle at center,#382e30 0px 2px,#554243 2px 3px);
+  display:grid;place-items:center;width:81px;height:81px;flex:none;border-radius:50%;color:#fff8de;box-shadow:0 3px 0 #67463538}
+#pup-home .record-now i svg {width:39px;height:39px;border-radius:50%;padding:8px;background:var(--side)}
+.record-now .spinning {animation:record-spin 5.4s linear infinite}
+@keyframes record-spin {to {transform:rotate(360deg)}}
+.record-transport {display:flex;justify-content:center;gap:6px;margin-top:10px}
+#pup-home .record-transport button {min-width:45px;min-height:41px;color:#2c7065}
+#pup-home .record-transport [data-do=recordSwitch]{background:#317264;color:#fff8e4;min-width:105px}
+#pup-home .record-list button {padding:6px 10px;min-height:47px;background:transparent}
+#pup-home .record-list i {width:31px;height:31px;border-radius:10px}
+#pup-home .record-list i svg {width:17px;height:17px}
+#pup-home .record-list button[aria-pressed=true]{background:#ddefe1;color:#266052}
+#pup-home .record-list small {margin-left:auto;font-size:11px;font-variant-numeric:tabular-nums}
+#pup-home.is-screening #controls,#pup-home.is-screening #room-tags,#pup-home.is-screening #unhide,
+#pup-home.is-screening #notice,#pup-home.is-screening #object-name{display:none}
+#screen-talk {position:absolute;inset:0;color:#fff6dc;background:linear-gradient(#261c28a8,transparent 23%,transparent 76%,#271a27b8);
+  box-shadow:inset 0 2.55vh #15141f,inset 0 -2.55vh #15141f}
+.scene-label {position:absolute;top:calc(var(--top) + 2.4vh);left:calc(var(--left) + 10px);display:grid;gap:4px;text-shadow:0 1px 5px #18101c}
+.scene-label small {font-size:11px;letter-spacing:.18em}.scene-label b{font-size:17px;letter-spacing:.05em}
+.film-buttons{position:absolute;right:var(--right);top:calc(var(--top) + 2.23vh);display:flex;gap:7px}
+#pup-home .film-buttons button{font-size:13px;min-height:39px;min-width:39px;padding:0 9px;border-radius:19px;background:#201d29ab;color:#fff4de;border:1px solid #ffecd942}
+#pup-home .film-buttons button svg{width:18px;height:18px}
+#pup-home .film-buttons [data-do=filmExit]{padding-inline:16px}
+.cinema-line {position:absolute;left:7%;right:7%;text-align:center;bottom:calc(var(--bottom) + 4.6vh);
+  font-size:clamp(17px,1.61vw,26px);font-weight:640;line-height:1.62;letter-spacing:.09em;color:#fffae6;
+  text-shadow:0 2px 5px #120f19,0 0 14px #120f19,0 1px 2px #120f19}
+.cinema-time {position:absolute;height:3px;background:#f8edd22f;bottom:1.13vh;left:9%;right:9%;border-radius:2px}
+.cinema-time i {display:block;height:100%;background:#f3c077;transform-origin:left;border-radius:2px}
+#pup-home .clue-list {margin:13px 0 0;display:grid;gap:17px}
+#pup-home .clue-list article {border-top:1px dashed var(--stitch);padding-top:12px}
+#pup-home .clue-list article>div {display:flex;justify-content:space-between;align-items:center}
+#pup-home .clue-list small {font-size:11px;color:#346e60}
+#pup-home .clue-list p {margin:5px 0}
+#pup-home .clue-list button{font-size:12px;padding:8px 14px;color:#276150;background:#dbebdd}
+#pup-home .clue-list svg {width:14px;height:14px}
+@media(max-width:440px) {
+  .scene-label b{font-size:14px}.scene-label small{font-size:10px}
+  .scene-label{left:var(--left)}
+  #pup-home .film-buttons{gap:3px}
+  #pup-home .film-buttons button{min-width:35px;padding:0 6px}
+  #pup-home .film-buttons [data-do=filmExit]{padding-inline:10px}
+}
+
+/* The workbench and the six-piece exhibition. */
+#pup-home .reply-note button {width:100%;padding:10px;color:var(--leaf);background:var(--mint);white-space:normal}
+#pup-home .work-choices {display:flex;gap:8px;margin:10px 0;flex:none}
+#pup-home .work-choices button {flex:1;min-height:114px;padding:10px 6px;background:var(--mint);color:var(--leaf);gap:7px}
+#pup-home .work-choices button:nth-child(2){background:var(--rose);color:#85412d}
+#pup-home .work-choices button svg{width:58px;height:52px}
+#pup-home .work-choices span{display:grid;gap:4px;text-align:left;font-size:15px}
+#pup-home .work-choices small{color:var(--pale);font-size:12px;font-weight:500}
+#pup-home .work-count button{min-height:41px}
+#pup-home .record-transport button{padding:0 12px;font-size:13px}
+#pup-home .record-transport svg{width:16px;height:16px}
+#pup-home .record-transport [data-do=recordNext]{flex-direction:row-reverse}
+#pup-home .record-list button,#pup-home .record-list span{white-space:normal;text-align:left}
+#pup-home .record-list small{white-space:nowrap;font-size:12px}
+#pup-home .clue strong{display:flex;gap:9px;align-items:center;font-size:15px}
+#pup-home .clue strong svg{width:18px;height:18px;color:var(--leaf)}
+#pup-home .clue small{font-size:12px;font-weight:650;white-space:nowrap}
+#pup-home .clue-list button{min-height:43px;font-size:13px}
+#pup-home .clue-list article p{line-height:1.8;font-size:14px}
+#pup-home .clue-list{gap:12px}
+#pup-home .work-count{margin-top:18px}
+@media(max-width:390px),(max-height:560px){
+  #pup-home .work-choices button{min-height:76px}
+  #pup-home .work-choices button svg{width:40px;height:38px}
+  #pup-home .work-choices span{font-size:13px}
+  #pup-home .work-count button{font-size:12px}
+  #pup-home .record-list small{font-size:11px}
+  #pup-home .record-transport button{padding:0 6px}
+}
+@media(max-width:475px){
+ #pup-home .film-buttons button svg{display:none}
+ #pup-home .film-buttons button,#pup-home .film-buttons [data-do=filmExit]{min-width:46px;min-height:41px;padding:0 6px;font-size:12px}
+ .scene-label{max-width:calc(100vw - 166px);left:var(--left)}
+ .scene-label b{font-size:13px}.scene-label small{letter-spacing:.03em}
+ #pup-home #study-work button{font-size:12px;padding:0 6px;min-height:41px}
+ #pup-home .work-slip>div button svg{display:none}
+ #pup-home #study-work .work-slip{padding:8px 10px}
+}
+@media(max-height:560px){
+ #pup-home .work-slip button{padding:0 6px;font-size:12px}
+ #pup-home .work-slip>div button svg{display:none}
+}
+
+#pup-home .work-count {display:flex;align-items:center;justify-content:space-between;gap:9px;border-top:1px dashed var(--stitch);padding:10px 0 0}
+#pup-home .work-count button {font-size:12px;background:#f1e8d2;padding:8px 12px}
+#pup-home .work-count button[aria-pressed=true]{background:#deeddd;color:#276355}
+#pup-home .work-log {display:grid;overflow:auto;min-height:124px;scrollbar-width:thin;margin-top:6px}
+#pup-home .work-log button {padding:8px 6px 8px 2px;justify-content:flex-start;text-align:left;gap:10px;border-radius:10px}
+#pup-home .work-log button i {display:grid;place-items:center;width:39px;height:39px;border-radius:9px;color:#fffcf2}
+.work-log button span {display:grid;gap:7px}.work-log button small{font-weight:500;font-size:11px;color:var(--pale)}
+#pup-home .work-log button>svg {width:16px;height:16px;margin-left:auto;color:#b15240}
+#pup-home .blank-prompt {background:#f1e6cb;padding:15px;border-radius:15px;text-align:center}
+#pup-home.at-wall #controls,#pup-home.at-wall #unhide,#pup-home.at-wall #room-tags{display:none}
+#study-work {position:absolute;inset:0}
+#study-work>.paper {position:absolute;display:flex;gap:4px;align-items:center;top:var(--top);right:var(--right);padding:6px 9px}
+#pup-home #study-work .work-slip {top:auto;bottom:var(--bottom);left:50%;right:auto;transform:translateX(-50%);width:max-content;max-width:95vw;display:grid;justify-items:center;gap:4px;padding:12px 20px 9px}
+.work-slip small {font-size:12px;color:var(--pale)}.work-slip b{font-size:18px;letter-spacing:.05em}
+.work-slip>div {display:flex;align-items:center;gap:3px;margin-top:5px}
+#pup-home #study-work button {font-size:13px;min-height:39px;padding:0 10px}
+#pup-home #study-work button[aria-pressed] {background:#f7e7cb;color:#903c32}
+#pup-home #study-work button[aria-pressed=true] {background:#a84837;color:#fffaf1}
+#pup-home #study-work button svg {width:18px;height:18px}
+@media(max-height:560px){
+ #pup-home #study-work .work-slip {display:flex;padding:4px 7px}
+ #pup-home .work-slip b {font-size:12px} #pup-home .work-slip small {display:none}
+}
+
+#pup-home #find-ball {z-index:3}
+#pup-home #room-tags {z-index:1}
+#pup-home #object-name,#pup-home #drop-guide {z-index:3}
+#pup-home.at-wall #notice {bottom:auto;top:calc(var(--top) + 58px)}
+#pup-home .fit-save [data-do=saveFit]:disabled {opacity:.6}
+#pup-home #controls:has(#find-ball:not([hidden])) #invite {display:none}
+
